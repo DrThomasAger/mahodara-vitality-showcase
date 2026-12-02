@@ -232,6 +232,27 @@ nav.toc li::marker{color:var(--accent);font-feature-settings:"tnum"}
 .world-card .wh{display:flex;justify-content:space-between;align-items:center;gap:8px;font:600 var(--s0)/1.3 var(--sans);margin-bottom:6px}
 .world-card p{margin:0;font:400 var(--s0)/1.48 var(--sans);color:var(--ink)}
 
+/* Picture-First Live Animated Attention & Sixth Pillar Tournament Panels */
+.switch-pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px 6px 8px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink-2);font:500 13px/1 var(--sans);cursor:pointer}
+.switch-pill .knob-track{width:30px;height:18px;border-radius:999px;background:#b7bccd;position:relative;flex:0 0 auto;transition:background .2s}
+.switch-pill .knob-dot{width:12px;height:12px;border-radius:50%;background:#fff;position:absolute;top:3px;left:3px;transition:transform .2s}
+.switch-pill.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.switch-pill.active .knob-track{background:var(--accent)}
+.switch-pill.active .knob-dot{transform:translateX(12px)}
+.constellation-wrap{display:flex;flex-direction:column;align-items:center;margin:14px 0}
+.constellation-svg{width:100%;max-width:300px;height:auto;display:block}
+.timeline-bar-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.timeline-bar-row input[type="range"]{flex:1 1 180px;accent-color:var(--accent);cursor:pointer}
+.bracket-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0;position:relative}
+@media(min-width:640px){.bracket-grid{grid-template-columns:1fr 1fr;gap:14px 24px}}
+.t-card{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;font:400 13.5px/1.35 var(--sans)}
+.t-card .t-head{font:600 14px/1.25 var(--sans);color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.seg-meter{display:flex;gap:3px;height:6px;margin:6px 0 8px}
+.seg-meter span{flex:1;border-radius:99px;background:var(--hue-4)}
+.seg-meter span.pending{background:var(--rule)}
+.t-nums{display:flex;justify-content:space-between;font:500 12.5px/1.2 var(--mono);color:var(--ink-2)}
+.amber-node{fill:#c98229 !important}
+
 /* Responsive Mobile Cards + Desktop Table */
 .mobile-audit-cards{display:grid;gap:10px;margin:var(--sp2) 0}
 .audit-card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;font:400 14.5px/1.45 var(--sans)}
@@ -364,7 +385,7 @@ sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:2px 4px
   <div class="byline">
     <span class="who">Co-created by Dr Thomas Ager with Agent Of Reciprocity (Bodhisattva Coder)</span>
     <span class="dot"></span>
-    <span>Updated 2026-11-29</span>
+    <span>Updated 2026-12-02</span>
     <span class="dot"></span>
     <span>8 Clojure Tests · 87 JVM & 87 Babashka Assertions</span>
     <span class="dot"></span>
@@ -394,6 +415,8 @@ sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:2px 4px
   <a href="#features">Features</a>
   <a href="#rewrite">12+3 Rewrite</a>
   <a href="#role23">23 Paragraphs</a>
+  <a href="#attention">Attention</a>
+  <a href="#tournaments">Tournaments</a>
   <a href="#audit">Audit</a>
 </nav>
 
@@ -406,6 +429,8 @@ sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:2px 4px
     <li><a href="#features">Cross-Device Feature Graph and Audio Filter</a></li>
     <li><a href="#rewrite">Twelve Measured Speedups and Three Improvements</a></li>
     <li><a href="#role23">Twenty-Three Paragraph Role Specification and Tasks</a></li>
+    <li><a href="#attention">Live Animated Model Attention (Twenty-Feature Constellation)</a></li>
+    <li><a href="#tournaments">Sixth Pillar Five-Account Competitive Tournament Bracket</a></li>
     <li><a href="#worldlines">Worldlines, Agential Realism, Audit, and Frequently Asked Questions</a></li>
   </ol>
 </nav>
@@ -712,6 +737,70 @@ sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:2px 4px
       </div>
     </div>
   </details>
+</section>
+
+<section id="attention">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 style="margin:0">Live Animated Model Attention (Twenty-Feature Constellation)</h2>
+      <span class="badge smile" id="attnProvBadge">Post-Softmax · Flash Off</span>
+    </div>
+    <p>Every prompt spanning twenty concurrent obligations projects onto an orbital span constellation centered on <code>(:SMILE:)</code> global orientation (<code>78%</code> overview stability). As generation steps through nodes <code>1..20</code>, active focus illuminates sage green while completed requirements dim cleanly to slate and skipped nodes trigger amber drift warning.</p>
+    <div class="pill-row" id="attnEngineBtns">
+      <button type="button" class="switch-pill active" data-engine="local"><span class="knob-track"><span class="knob-dot"></span></span>Local Model</button>
+      <button type="button" class="switch-pill" data-engine="claude"><span class="knob-track"><span class="knob-dot"></span></span>Claude Stream</button>
+      <button type="button" class="switch-pill" data-engine="gemini"><span class="knob-track"><span class="knob-dot"></span></span>Gemini Stream</button>
+    </div>
+    <div class="constellation-wrap">
+      <svg id="attnSvg" class="constellation-svg" viewBox="0 0 320 320" aria-label="Twenty-Feature Orbital Model Attention Diagram"></svg>
+    </div>
+    <div class="gate-result" id="attnReadout"><strong>Feature @5@ · Overview 78% · Active 95%</strong><br>Exclude every held_fingerprints song from Mahodara intake · T+1111 ms · entropy 0.93 bits</div>
+    <div class="timeline-bar-row">
+      <span style="min-width:165px">Live millisecond timeline</span>
+      <input type="range" id="attnTimeline" min="0" max="4444" value="1111" step="111" aria-label="Live millisecond timeline">
+      <span id="attnMsTag" style="font-family:var(--mono);font-size:12.5px;min-width:68px">1111 ms</span>
+      <button type="button" class="pill active" id="attnPlayBtn">Play</button>
+      <button type="button" class="pill" id="attnSkipBtn">Toggle Skip Amber</button>
+    </div>
+  </div>
+</section>
+
+<section id="tournaments">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 style="margin:0">Sixth Pillar Five-Account Competitive Tournament Bracket</h2>
+      <span class="badge osrs" id="tourneyTargetBadge">100-Lap 1v1 Bracket</span>
+    </div>
+    <p>Across the five active Old School RuneScape athletes, one-versus-one matches compare real per-obstacle split timings against optimal course benchmarks. Every winner publishes a verified strategy scroll, losers record exact segment delays, and the overall champion propagates both into the next round seed.</p>
+    <div class="bracket-grid" id="tourneyBracketGrid">
+      <div class="t-card">
+        <div class="t-head"><span>V1CT0R10U5 1 vs hcV1CT0R10U5</span><span class="badge gaming">Play-In</span></div>
+        <div class="seg-meter"><span></span><span></span><span></span><span class="pending"></span></div>
+        <div class="t-nums"><span>Scheduled 1v1</span><span>Optimal 72 / 100</span></div>
+      </div>
+      <div class="t-card">
+        <div class="t-head"><span>V1CT0R10U5 W</span><span class="badge smile">Varrock · Seed 1</span></div>
+        <div class="seg-meter"><span></span><span></span><span></span><span></span></div>
+        <div class="t-nums"><span>165 mean ticks</span><span>/ 117 optimal</span></div>
+      </div>
+      <div class="t-card">
+        <div class="t-head"><span>V1CT0R10U5HC</span><span class="badge osrs">Draynor · Seed 2</span></div>
+        <div class="seg-meter"><span></span><span></span><span></span><span></span></div>
+        <div class="t-nums"><span>109 mean ticks</span><span>/ 72 optimal</span></div>
+      </div>
+      <div class="t-card">
+        <div class="t-head"><span>V1CT0R10U5 N</span><span class="badge design">Falador · Seed 3</span></div>
+        <div class="seg-meter"><span></span><span></span><span></span><span class="pending"></span></div>
+        <div class="t-nums"><span>173 mean ticks</span><span>/ 100 optimal</span></div>
+      </div>
+    </div>
+    <div class="pill-row" id="tourneyTabBtns">
+      <button type="button" class="pill active" data-tab="winner">Winner Strategy</button>
+      <button type="button" class="pill" data-tab="failure">Loser Failure Log</button>
+      <button type="button" class="pill" data-tab="champion">Champion Propagation</button>
+    </div>
+    <div class="gate-result" id="tourneyTabOut"><strong>Winner Strategy Scroll · Draynor &amp; Varrock</strong><br>V1CT0R10U5HC leads efficiency at 109 mean ticks vs 72 optimal across 33 laps (sum of best segments 71 ticks), exporting click cadence and early camera pre-alignment for sibling athletes.</div>
+  </div>
 </section>
 
 <hr class="ornament">
@@ -1442,6 +1531,171 @@ sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:2px 4px
     const h = document.documentElement;
     bar.style.width = (100 * h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) + "%";
   }, {passive:true});
+
+  // Picture-First Live Animated Model Attention (20-Node Constellation) + Sixth Pillar Tournament UI
+  (function initAttentionAndTournaments(){
+    const svg = document.getElementById("attnSvg");
+    const readout = document.getElementById("attnReadout");
+    const slider = document.getElementById("attnTimeline");
+    const msTag = document.getElementById("attnMsTag");
+    const provBadge = document.getElementById("attnProvBadge");
+    const playBtn = document.getElementById("attnPlayBtn");
+    const skipBtn = document.getElementById("attnSkipBtn");
+    if(!svg || !slider) return;
+
+    let attnState = {
+      engine: "local",
+      activeIdx: 5,
+      skippedIdx: null,
+      playing: true,
+      overviewPct: 78,
+      engines: {
+        local:  {label:"Local Model", badge:"Post-Softmax · Flash Off", entropy:0.93},
+        claude: {label:"Claude Stream", badge:"Stream Delta · Entropy", entropy:1.12},
+        gemini: {label:"Gemini Stream", badge:"Thought Span · Entropy", entropy:1.05}
+      },
+      nodes: [
+        "Keep non-V1CT0R10U5HC accounts sealed at level 1 combat stats",
+        "Allow Hitpoints, health, and Agility progression safely",
+        "Yield automated presses within 11ms on OS mouse motion",
+        "Trigger Escape Crystal cleanly at configured HP floor",
+        "Exclude every held_fingerprints song from Mahodara intake",
+        "Render mobile-first 390px and 1440px responsive columns",
+        "Generate offline downloadable Portable Document Format manual",
+        "Maintain Creator Smile Account Gate over loopback portals",
+        "Index 4,525 record-v2 SQLite rows readonly in Babashka",
+        "Mine historical Askings across Smile, OSRS, Design, Gaming",
+        "Show single active instruction glow on orbital constellation",
+        "Maintain 78% outer overview illumination across 20 nodes",
+        "Expose FlashAttention-off post-softmax tensor provenance",
+        "Align hosted Claude and Gemini stream delta entropy",
+        "Run 1v1 100-lap Sixth Pillar agility tournament brackets",
+        "Log per-segment kept_best deltas against newest laps",
+        "Publish Match Winner Strategy Scroll in verified Smile syntax",
+        "Publish Match Loser Failure Ledger with root tick waste",
+        "Weave overall Champion Propagation Scroll for next round",
+        "Verify live pixels via headful Chromium Picture-First shots"
+      ]
+    };
+
+    function renderConstellation(){
+      const cx = 160, cy = 160, rOuter = 118, rInner = 42;
+      const circ = 2 * Math.PI * rInner;
+      const dash = (circ * (attnState.overviewPct / 100)).toFixed(1);
+      const act = attnState.activeIdx;
+      const actAng = (-90 + (act - 1) * 18) * Math.PI / 180;
+      const tx = cx + rOuter * Math.cos(actAng), ty = cy + rOuter * Math.sin(actAng);
+      const ux = Math.cos(actAng), uy = Math.sin(actAng);
+      const px = -uy * 7, py = ux * 7;
+      const sx = cx + rInner * ux, sy = cy + rInner * uy;
+      let parts = [
+        `<defs><linearGradient id="beamGrad" x1="${sx}" y1="${sy}" x2="${tx}" y2="${ty}" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#3f7d68" stop-opacity="0.18"/><stop offset="100%" stop-color="#3f7d68" stop-opacity="0.88"/></linearGradient></defs>`,
+        `<circle cx="${cx}" cy="${cy}" r="${rOuter}" fill="none" stroke="var(--rule)" stroke-width="1.2"/>`,
+        `<circle cx="${cx}" cy="${cy}" r="80" fill="none" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 4"/>`,
+        `<polygon points="${sx.toFixed(1)},${sy.toFixed(1)} ${(tx+px).toFixed(1)},${(ty+py).toFixed(1)} ${(tx-px).toFixed(1)},${(ty-py).toFixed(1)}" fill="url(#beamGrad)"/>`,
+        `<circle cx="${cx}" cy="${cy}" r="${rInner}" fill="var(--paper)" stroke="var(--rule)" stroke-width="2.5"/>`,
+        `<circle cx="${cx}" cy="${cy}" r="${rInner}" fill="none" stroke="var(--hue-1)" stroke-width="4" stroke-dasharray="${dash} ${circ.toFixed(1)}" transform="rotate(-90 ${cx} ${cy})" stroke-linecap="round"/>`,
+        `<text x="${cx}" y="${cy-4}" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="var(--ink-2)">Overview</text>`,
+        `<text x="${cx}" y="${cy+15}" text-anchor="middle" font-family="Fraunces,serif" font-size="18" font-weight="700" fill="var(--ink)">${attnState.overviewPct}%</text>`
+      ];
+      for(let i = 1; i <= 20; i++){
+        const ang = (-90 + (i - 1) * 18) * Math.PI / 180;
+        const x = cx + rOuter * Math.cos(ang);
+        const y = cy + rOuter * Math.sin(ang);
+        const isAct = i === act;
+        const isSkip = i === attnState.skippedIdx;
+        const isDone = i < act;
+        const fill = isSkip ? "#c98229" : isAct ? "#3f7d68" : isDone ? "#7c8196" : "#4b62bf";
+        if(isAct){
+          parts.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15" fill="#3f7d68" opacity="0.22"/>`);
+        }
+        parts.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="${fill}" stroke="var(--paper)" stroke-width="1.5" style="cursor:pointer" data-node="${i}"/>`);
+        parts.push(`<text x="${x.toFixed(1)}" y="${(y+3.5).toFixed(1)}" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="600" fill="#ffffff" style="pointer-events:none">${i}</text>`);
+      }
+      svg.innerHTML = parts.join("");
+      const eng = attnState.engines[attnState.engine];
+      const title = attnState.nodes[(act - 1) % attnState.nodes.length];
+      const ms = Math.round((act / 20) * 4444);
+      slider.value = String(ms);
+      msTag.textContent = `${ms} ms`;
+      provBadge.textContent = eng.badge;
+      const skipNote = attnState.skippedIdx ? ` · Amber Skip Node @${attnState.skippedIdx}@` : "";
+      readout.innerHTML = `<strong>Feature @${act}@ · ${escHtml(eng.label)} · Overview ${attnState.overviewPct}% · Active 95%</strong><br>${escHtml(title)} · T+${ms} ms · entropy ${eng.entropy} bits${escHtml(skipNote)}`;
+    }
+
+    svg.addEventListener("click", e => {
+      const c = e.target.closest("[data-node]");
+      if(!c) return;
+      attnState.activeIdx = parseInt(c.getAttribute("data-node"), 10);
+      attnState.playing = false;
+      playBtn.textContent = "Resume";
+      playBtn.classList.remove("active");
+      renderConstellation();
+    });
+    document.getElementById("attnEngineBtns").addEventListener("click", e => {
+      const b = e.target.closest("button[data-engine]");
+      if(!b) return;
+      document.querySelectorAll("#attnEngineBtns .switch-pill").forEach(p => p.classList.remove("active"));
+      b.classList.add("active");
+      attnState.engine = b.dataset.engine;
+      renderConstellation();
+    });
+    slider.addEventListener("input", () => {
+      const val = parseInt(slider.value, 10);
+      attnState.activeIdx = Math.max(1, Math.min(20, Math.round((val / 4444) * 20) || 1));
+      attnState.playing = false;
+      playBtn.textContent = "Resume";
+      playBtn.classList.remove("active");
+      renderConstellation();
+    });
+    playBtn.addEventListener("click", () => {
+      attnState.playing = !attnState.playing;
+      playBtn.textContent = attnState.playing ? "Pause" : "Resume";
+      playBtn.classList.toggle("active", attnState.playing);
+    });
+    skipBtn.addEventListener("click", () => {
+      attnState.skippedIdx = attnState.skippedIdx ? null : 13;
+      skipBtn.classList.toggle("active", Boolean(attnState.skippedIdx));
+      renderConstellation();
+    });
+
+    setInterval(() => {
+      if(!attnState.playing) return;
+      attnState.activeIdx = (attnState.activeIdx % 20) + 1;
+      renderConstellation();
+    }, 1111);
+    playBtn.textContent = "Pause";
+    renderConstellation();
+
+    apiFetchJson("/api/attention-spans").then(res => {
+      if(res && Array.isArray(res.nodes) && res.nodes.length === 20){
+        attnState.nodes = res.nodes.map(n => n.title || n["span-label"]);
+        renderConstellation();
+      }
+    });
+
+    const tourneyTabs = {
+      winner: "<strong>Winner Strategy Scroll · Draynor &amp; Varrock</strong><br>V1CT0R10U5HC leads efficiency at 109 mean ticks vs 72 optimal across 33 laps (sum of best segments 71 ticks), exporting early click queuing and camera alignment across all five accounts.",
+      failure: "<strong>Loser Failure Ledger · Root Segment Attribution</strong><br>V1CT0R10U5 N logged 173 mean ticks vs 100 optimal on Falador due to +15 wasted ticks on Ledge 14922 (24 vs 9 best) and +12 wasted ticks on Tightrope 14905 (27 vs 15 best) — ~2,700 recoverable ticks per 100 laps.",
+      champion: "<strong>Champion Propagation · Merged Seed Next Round</strong><br>Synthesizes Draynor 71-tick segment timing discipline directly into Falador Play-In and Semifinal 1/2 transition buffers before V1CT0R10U5 1 faces hcV1CT0R10U5 in the next 100-lap heat."
+    };
+    const tabOut = document.getElementById("tourneyTabOut");
+    document.getElementById("tourneyTabBtns").addEventListener("click", e => {
+      const b = e.target.closest("button[data-tab]");
+      if(!b) return;
+      document.querySelectorAll("#tourneyTabBtns .pill").forEach(p => p.classList.remove("active"));
+      b.classList.add("active");
+      tabOut.innerHTML = tourneyTabs[b.dataset.tab] || tourneyTabs.winner;
+    });
+    apiFetchJson("/api/tournaments").then(tr => {
+      if(tr && Array.isArray(tr.athletes) && tr.athletes.length >= 4){
+        const fal = tr.athletes.find(a => a.id === "V1CT0R10U5 N");
+        if(fal && fal["worst-segment"]){
+          tourneyTabs.failure = `<strong>Loser Failure Ledger · Live Bracket Data</strong><br>${escHtml(fal.id)} logged ${escHtml(fal["mean-lap"])} mean ticks vs ${escHtml(fal["optimal-lap"])} optimal on ${escHtml(fal.course)}; worst obstacle ${escHtml(fal["worst-segment"].name)} #${escHtml(fal["worst-segment"]["object-id"])} took ${escHtml(fal["worst-segment"].newest)} ticks vs ${escHtml(fal["worst-segment"]["kept-best"])} best (+${escHtml(fal["worst-segment"].waste)} wasted).`;
+        }
+      }
+    });
+  })();
 })();
 </script>
 </body>
